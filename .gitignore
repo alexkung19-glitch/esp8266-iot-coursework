@@ -1,0 +1,15 @@
+# 個人設定與憑證
+config.h
+secrets.h
+
+# 二進位報告/簡報/壓縮檔（見 docs/reports-index.md）
+*.docx
+*.pptx
+*.zip
+*.jfif
+
+# OS / 編輯器
+.DS_Store
+Thumbs.db
+.vscode/
+*.swp
