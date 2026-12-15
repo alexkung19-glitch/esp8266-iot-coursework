@@ -72,3 +72,13 @@
 ## 與碩士論文的關聯
 
 這批作業是 IoT 基礎能力的累積：感測器讀取、Wi-Fi 連線、網頁/雲端資料呈現。碩士論文的 ESP32 靜電計延續同一條路線——類比感測前端 + ESP32 ADC 取樣 + MQTT 即時監控網頁——差別在於量測對象換成靜電場、加入校正換算與 OLED 本地顯示。
+
+## 依主題拆分的 repo
+
+本 repo 為總覽索引，程式已依主題拆分至以下 repo（內容相同，去敏版本）：
+
+- [esp8266-wifi-led-control](https://github.com/alexkung19-glitch/esp8266-wifi-led-control)：Wi-Fi 掃描與網頁控制 LED（5 支）
+- [esp8266-sensor-web](https://github.com/alexkung19-glitch/esp8266-sensor-web)：DHT、可變電阻、超音波感測器網頁顯示（4 支）
+- [esp8266-google-sheets](https://github.com/alexkung19-glitch/esp8266-google-sheets)：感測資料上傳 Google Sheets（3 支）
+- [esp8266-line-notify](https://github.com/alexkung19-glitch/esp8266-line-notify)：LINE Notify 通知（1 支）
+- [esp32-ldr-line-notify](https://github.com/alexkung19-glitch/esp32-ldr-line-notify)：ESP32 光敏電阻與 LINE Notify（7 支）
